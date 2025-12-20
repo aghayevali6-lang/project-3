@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ali Aghayev — Portfolio</title>
+  <meta name="description" content="Ali Aghayev — Mathematics student at ADA University. Projects, skills, and contact.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Ali Aghayev</a>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="site-nav" id="siteNav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Welcome. I am Ali Aghayev.</h1>
+          <p>Academic-focused undergraduate in Mathematics at ADA University. I pursue rigorous problem solving and contribute to projects that bridge theoretical insight with practical implementation.</p>
+          <p class="cta-row">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn" href="#contact">Contact</a>
+          </p>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <img src="assets/7bfc767d-e31e-4e1b-9587-b7e6919a434d.jpg" alt="Ali Aghayev" style="display:none">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About</h2>
+      <p>My name is Ali Aghayev. I was born in Sumgait on 10 April 2008. I am currently an undergraduate student at ADA University, majoring in Mathematics. My academic interests include rigorous problem solving, mathematical modelling, and their applications in computational and data-driven projects. I maintain a disciplined approach to study and project work, and I welcome opportunities for academic collaboration and research.</p>
+    </section>
+
+    <section id="projects" class="container projects">
+      <h2>Selected Project</h2>
+      <div class="projects-grid">
+        <article class="project-card" data-image="assets/WhatsApp Image 2025-12-14 at 20.53.36.jpeg" tabindex="0" role="button" aria-pressed="false">
+          <img src="assets/WhatsApp Image 2025-12-14 at 20.53.36.jpeg" alt="Hour of Code thumbnail">
+          <div class="card-body">
+            <h3>Hour of Code</h3>
+            <p>Collaborative outreach project to motivate children to begin coding using the Bug Arena platform. Click to view the project photograph.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="container skills">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>Problem Solving & Mathematical Analysis</li>
+        <li>Data-Driven Projects</li>
+        <li>Computer Science Fundamentals</li>
+        <li>Teamwork & Collaboration</li>
+        <li>Academic Research</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <p>Please use the form below or the contact details to reach me. I typically respond to academic and professional inquiries within a few business days.</p>
+      <form id="contactForm">
+        <label for="name">Name</label>
+        <input id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button class="btn primary" type="submit">Send Message</button>
+      </form>
+      <p class="muted">Primary email: <a href="mailto:aaghayev25444@gmail.com">aaghayev25444@gmail.com</a></p>
+      <p class="muted">University email: <a href="mailto:aaghayev25444@ada.edu.az">aaghayev25444@ada.edu.az</a></p>
+      <p class="muted">Phone: <a href="tel:+994555838277">+994 55 583 8277</a></p>
+      <p class="muted">GitHub: <a href="https://github.com/aghayevali6-lang/My-Project-3" target="_blank">github.com/aghayevali6-lang/My-Project-3</a></p>
+      <p class="muted">Codecademy: <a href="https://www.codecademy.com/profiles/java7145340450" target="_blank">codecademy.com/profiles/java7145340450</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Ali Aghayev — Built with care.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox / modal for project photo -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <div class="lightbox-inner" role="dialog" aria-label="Project photo">
+      <button class="lightbox-close" aria-label="Close">×</button>
+      <img src="" alt="Project image" />
+    </div>
+  </div>
+
+  <!-- Floating profile badge (click to open contact) -->
+  <div class="profile-badge" id="profileBadge">
+    <a href="#contact" aria-label="Contact Ali Aghayev"><img src="assets/7bfc767d-e31e-4e1b-9587-b7e6919a434d.jpg" alt="Ali Aghayev"></a>
+  </div>
+
+  <!-- GitHub link -->
+  <a href="https://github.com/aghayevali6-lang/My-Project-3" target="_blank" class="github-link" aria-label="GitHub profile">
+    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.868-.013-1.703-2.782.603-3.369-1.343-3.369-1.343-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.544 2.914 1.18.09-.916.35-1.544.637-1.9-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z" fill="currentColor"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
